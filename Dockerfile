@@ -30,7 +30,7 @@ ENV GST_RTSP_CONFIG=/etc/gst-rtsp
 RUN mkdir --parent ${GST_RTSP_CONFIG}
 
 # Configure: supervisor
-COPY supervisord.gst-rtsp.conf /etc/supervisor/conf.d/gst-rtsp.conf
+#COPY supervisord.gst-rtsp.conf /etc/supervisor/conf.d/gst-rtsp.conf
 
 # Configure: healthcheck
 COPY healthcheck.gst-rtsp /etc/healthcheck.d/gst-rtsp
