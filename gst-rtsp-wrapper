@@ -3,7 +3,7 @@
 set -e -o pipefail
 shopt -s nullglob
 
-source /usr/local/lib/entrypoint.sh
+source /usr/lib/entrypoint.sh
 
 args=()
 log "Including endpoint configurations ..."
