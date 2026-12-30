@@ -6,13 +6,13 @@ shopt -s nullglob
 source /usr/lib/entrypoint.sh
 
 args=()
-log "Including endpoint configurations ..."
+logger_info "Including endpoint configurations ..."
 for i in "${GST_RTSP_CONFIG}/"*.conf
 do
 	endpoint="$(basename "${i}")"
 	endpoint="${endpoint%.*}"
 	endpoint="${endpoint,,}"
-	log "\t${endpoint}"
+	logger_info "\t${endpoint}"
 	args+=("/${endpoint}" "$(cat "${i}")")
 done
 
